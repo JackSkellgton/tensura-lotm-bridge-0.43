@@ -1,0 +1,13 @@
+{
+  "values": [
+    { "id": "lotmcraft:one_pound", "required": false },
+    { "id": "lotmcraft:one_soli", "required": false },
+    { "id": "lotmcraft:spirituality_gem", "required": false },
+    { "id": "lotmcraft:blank_charm", "required": false },
+    { "id": "lotmcraft:paper_figurine_substitute", "required": false },
+    { "id": "tensura:bronze_coin", "required": false },
+    { "id": "tensura:silver_coin", "required": false },
+    { "id": "tensura:gold_coin", "required": false },
+    { "id": "tensura:stellar_gold_coin", "required": false }
+  ]
+}

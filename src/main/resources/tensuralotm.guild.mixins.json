@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.mcslop.tensuralotm.mixin.guild",
+  "plugin": "com.mcslop.tensuralotm.mixin.guild.GuildMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "GuildTaskMergeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "vertex": "tensuralotm:castle_gate",
+  "fragment": "tensuralotm:castle_gate",
+  "samplers": [],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "Eye", "type": "float", "count": 3, "values": [ 0.0, 0.0, 0.0 ] },
+    { "name": "Time", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "Shown", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Climbed", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "Awake", "type": "float", "count": 1, "values": [ 0.0 ] }
+  ]
+}

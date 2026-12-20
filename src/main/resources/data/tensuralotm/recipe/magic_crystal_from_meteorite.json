@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [ { "item": "lotmcraft:meteorite_crystal" },{ "item": "tensura:low_quality_magic_crystal" } ],
+  "result": { "id": "tensura:medium_quality_magic_crystal", "count": 1 }
+}

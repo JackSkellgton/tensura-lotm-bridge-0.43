@@ -1,0 +1,5 @@
+{"replace": false, "values": [
+  {"id": "lotmcraft:mind_based", "required": false}, {"id": "lotmcraft:imagination", "required": false}, {"id": "lotmcraft:awe", "required": false},
+  {"id": "lotmcraft:provocation", "required": false}, {"id": "lotmcraft:trial_of_madness", "required": false}, {"id": "lotmcraft:torture", "required": false},
+  {"id": "lotmcraft:horror", "required": false}, {"id": "lotmcraft:degeneration", "required": false}
+]}

@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [ { "item": "tensura:silver_ingot" },{ "item": "tensura:low_quality_magic_crystal" } ],
+  "result": { "id": "lotmcraft:mysterious_silver_plate", "count": 1 }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [ { "item": "tensura:magic_ore_shard" },{ "item": "minecraft:paper" },{ "item": "minecraft:paper" } ],
+  "result": { "id": "lotmcraft:blank_charm", "count": 2 }
+}

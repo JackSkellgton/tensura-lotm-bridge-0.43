@@ -1,0 +1,6 @@
+newmtl painted
+Ka 0 0 0
+map_Kd tensuralotm:item/poison_bottle_open
+newmtl glass
+Ka 0 0 0
+map_Kd tensuralotm:item/poison_bottle_glass

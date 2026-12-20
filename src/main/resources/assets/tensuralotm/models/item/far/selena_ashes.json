@@ -1,0 +1,9 @@
+{
+  "parent": "tensuralotm:item/near/selena_ashes",
+  "loader": "neoforge:obj",
+  "model": "tensuralotm:models/artifact/selena_ashes_far.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "render_type": "minecraft:cutout"
+}

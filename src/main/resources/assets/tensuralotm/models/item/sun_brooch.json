@@ -1,0 +1,30 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "tensuralotm:item/sun_brooch"
+  },
+  "base": {
+    "parent": "tensuralotm:item/near/sun_brooch"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "tensuralotm:item/icon/sun_brooch"
+    },
+    "thirdperson_righthand": {
+      "parent": "tensuralotm:item/far/sun_brooch"
+    },
+    "thirdperson_lefthand": {
+      "parent": "tensuralotm:item/far/sun_brooch"
+    },
+    "ground": {
+      "parent": "tensuralotm:item/far/sun_brooch"
+    },
+    "fixed": {
+      "parent": "tensuralotm:item/far/sun_brooch"
+    },
+    "head": {
+      "parent": "tensuralotm:item/far/sun_brooch"
+    }
+  }
+}

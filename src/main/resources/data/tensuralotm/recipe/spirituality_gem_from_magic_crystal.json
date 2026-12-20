@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [ { "item": "tensura:medium_quality_magic_crystal" },{ "item": "lotmcraft:soul_powder" },{ "item": "minecraft:amethyst_shard" } ],
+  "result": { "id": "lotmcraft:spirituality_gem", "count": 1 }
+}

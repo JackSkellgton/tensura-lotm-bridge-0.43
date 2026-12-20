@@ -1,0 +1,10 @@
+{
+  "title": "task.tensuralotm.evernight_fulgrim_eyes.title",
+  "description": "task.tensuralotm.evernight_fulgrim_eyes.description",
+  "rank": "A",
+  "required_item": "lotmcraft:hound_of_fulgrim_eyes",
+  "amount": 1,
+  "reward_item": "tensura:stellar_gold_coin",
+  "reward_count": 1,
+  "experience": 400
+}

@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_artifice"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tensura"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": [
+      {
+        "item": "tensura:silver_ingot"
+      },
+      {
+        "item": "tensura:raw_silver"
+      }
+    ],
+    "B": {
+      "item": "irons_artifice:blackpowder"
+    }
+  },
+  "pattern": [
+    " S ",
+    "SBS",
+    " S "
+  ],
+  "result": {
+    "count": 2,
+    "id": "tensuralotm:silver_bullet_modifier"
+  }
+}

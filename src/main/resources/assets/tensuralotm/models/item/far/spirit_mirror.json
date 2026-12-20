@@ -1,0 +1,9 @@
+{
+  "parent": "tensuralotm:item/near/spirit_mirror",
+  "loader": "neoforge:obj",
+  "model": "tensuralotm:models/artifact/spirit_mirror_far.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "render_type": "minecraft:cutout"
+}

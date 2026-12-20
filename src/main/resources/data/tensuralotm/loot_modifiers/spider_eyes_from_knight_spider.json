@@ -1,0 +1,5 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [ { "condition": "neoforge:loot_table_id", "loot_table_id": "tensura:entities/knight_spider" } ],
+  "table": "tensuralotm:inject/spider_eyes"
+}

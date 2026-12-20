@@ -1,0 +1,38 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "tensuralotm:item/poison_bottle"
+  },
+  "base": {
+    "parent": "tensuralotm:item/near/poison_bottle"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "tensuralotm:item/icon/poison_bottle"
+    },
+    "thirdperson_righthand": {
+      "parent": "tensuralotm:item/far/poison_bottle"
+    },
+    "thirdperson_lefthand": {
+      "parent": "tensuralotm:item/far/poison_bottle"
+    },
+    "ground": {
+      "parent": "tensuralotm:item/far/poison_bottle"
+    },
+    "fixed": {
+      "parent": "tensuralotm:item/far/poison_bottle"
+    },
+    "head": {
+      "parent": "tensuralotm:item/far/poison_bottle"
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "tensuralotm:open": 1
+      },
+      "model": "tensuralotm:item/poison_bottle_open"
+    }
+  ]
+}

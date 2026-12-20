@@ -1,0 +1,30 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "tensuralotm:item/artifact_palette"
+  },
+  "base": {
+    "parent": "tensuralotm:item/near/arrodes"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "tensuralotm:item/icon/arrodes"
+    },
+    "thirdperson_righthand": {
+      "parent": "tensuralotm:item/far/arrodes"
+    },
+    "thirdperson_lefthand": {
+      "parent": "tensuralotm:item/far/arrodes"
+    },
+    "ground": {
+      "parent": "tensuralotm:item/far/arrodes"
+    },
+    "fixed": {
+      "parent": "tensuralotm:item/far/arrodes"
+    },
+    "head": {
+      "parent": "tensuralotm:item/far/arrodes"
+    }
+  }
+}

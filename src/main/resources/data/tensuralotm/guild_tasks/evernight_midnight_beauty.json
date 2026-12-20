@@ -1,0 +1,10 @@
+{
+  "title": "task.tensuralotm.evernight_midnight_beauty.title",
+  "description": "task.tensuralotm.evernight_midnight_beauty.description",
+  "rank": "F",
+  "required_item": "lotmcraft:midnight_beauty_flower",
+  "amount": 3,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 2,
+  "experience": 30
+}

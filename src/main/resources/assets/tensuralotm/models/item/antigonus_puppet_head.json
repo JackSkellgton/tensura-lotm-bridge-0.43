@@ -1,0 +1,150 @@
+{
+  "loader": "neoforge:obj",
+  "model": "tensuralotm:models/artifact/antigonus_puppet_head_near.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "gui_light": "front",
+  "textures": {
+    "particle": "tensuralotm:item/antigonus_puppet"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        8,
+        -20,
+        0
+      ],
+      "translation": [
+        0,
+        0.2,
+        0
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        80,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        2.2,
+        3.2
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        80,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        2.2,
+        3.2
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -22,
+        0
+      ],
+      "translation": [
+        0,
+        3.6,
+        -1.0
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        -22,
+        0
+      ],
+      "translation": [
+        0,
+        3.6,
+        -1.0
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "render_type": "minecraft:cutout"
+}

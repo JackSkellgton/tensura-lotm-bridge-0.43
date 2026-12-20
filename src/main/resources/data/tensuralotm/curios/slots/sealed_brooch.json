@@ -1,0 +1,6 @@
+{
+  "order": 211,
+  "size": 1,
+  "icon": "tensuralotm:slot/empty_sealed_brooch_slot",
+  "validators": ["curios:tag"]
+}

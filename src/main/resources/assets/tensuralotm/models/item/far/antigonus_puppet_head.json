@@ -1,0 +1,9 @@
+{
+  "parent": "tensuralotm:item/antigonus_puppet_head",
+  "loader": "neoforge:obj",
+  "model": "tensuralotm:models/artifact/antigonus_puppet_head_far.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "render_type": "minecraft:cutout"
+}

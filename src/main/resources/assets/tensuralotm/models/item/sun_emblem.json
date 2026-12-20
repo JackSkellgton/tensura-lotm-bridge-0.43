@@ -1,0 +1,30 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "tensuralotm:item/sun_emblem"
+  },
+  "base": {
+    "parent": "tensuralotm:item/near/sun_emblem"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "tensuralotm:item/icon/sun_emblem"
+    },
+    "thirdperson_righthand": {
+      "parent": "tensuralotm:item/far/sun_emblem"
+    },
+    "thirdperson_lefthand": {
+      "parent": "tensuralotm:item/far/sun_emblem"
+    },
+    "ground": {
+      "parent": "tensuralotm:item/far/sun_emblem"
+    },
+    "fixed": {
+      "parent": "tensuralotm:item/far/sun_emblem"
+    },
+    "head": {
+      "parent": "tensuralotm:item/far/sun_emblem"
+    }
+  }
+}

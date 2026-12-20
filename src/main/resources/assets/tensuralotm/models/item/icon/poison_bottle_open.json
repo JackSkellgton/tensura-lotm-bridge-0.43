@@ -1,0 +1,6 @@
+{
+  "parent": "tensuralotm:item/icon/flat",
+  "textures": {
+    "icon": "tensuralotm:item/icon/poison_bottle_open"
+  }
+}

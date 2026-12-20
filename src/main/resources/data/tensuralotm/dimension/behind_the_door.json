@@ -1,0 +1,18 @@
+{
+  "type": "tensuralotm:behind_the_door",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "tensuralotm:behind_the_door",
+      "lakes": false,
+      "features": false,
+      "layers": [
+        {
+          "block": "minecraft:black_concrete",
+          "height": 1
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

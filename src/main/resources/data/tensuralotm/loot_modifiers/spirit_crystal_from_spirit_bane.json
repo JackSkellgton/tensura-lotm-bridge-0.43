@@ -1,0 +1,5 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [ { "condition": "neoforge:loot_table_id", "loot_table_id": "lotmcraft:entities/spirit_bane" } ],
+  "table": "tensuralotm:inject/spirit_crystal"
+}

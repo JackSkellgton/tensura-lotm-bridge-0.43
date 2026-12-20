@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [ { "type": "neoforge:mod_loaded", "modid": "irons_artifice" } ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "tag": "c:ingots/iron" },
+    "G": { "item": "minecraft:gunpowder" },
+    "F": { "item": "minecraft:flint" },
+    "L": { "tag": "minecraft:logs" }
+  },
+  "pattern": [
+    "III",
+    " GF",
+    "  L"
+  ],
+  "result": { "count": 1, "id": "irons_artifice:blackpowder_revolver" }
+}

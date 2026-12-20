@@ -1,0 +1,10 @@
+{
+  "title": "task.tensuralotm.combat_magma_giant_core.title",
+  "description": "task.tensuralotm.combat_magma_giant_core.description",
+  "rank": "B",
+  "required_item": "lotmcraft:magma_giant_core",
+  "amount": 1,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 4,
+  "experience": 260
+}

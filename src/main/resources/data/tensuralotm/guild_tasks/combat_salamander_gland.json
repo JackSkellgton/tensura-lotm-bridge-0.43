@@ -1,0 +1,10 @@
+{
+  "title": "task.tensuralotm.combat_salamander_gland.title",
+  "description": "task.tensuralotm.combat_salamander_gland.description",
+  "rank": "D",
+  "required_item": "lotmcraft:fire_salamander_gland",
+  "amount": 2,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 1,
+  "experience": 100
+}

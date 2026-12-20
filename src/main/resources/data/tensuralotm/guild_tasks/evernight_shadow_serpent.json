@@ -1,0 +1,10 @@
+{
+  "title": "task.tensuralotm.evernight_shadow_serpent.title",
+  "description": "task.tensuralotm.evernight_shadow_serpent.description",
+  "rank": "C",
+  "required_item": "lotmcraft:fangs_of_a_shadow_serpent",
+  "amount": 1,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 2,
+  "experience": 160
+}

@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "tensuralotm:block/labyrinth_gate"
+    },
+    "axis=z": {
+      "model": "tensuralotm:block/labyrinth_gate",
+      "y": 90
+    }
+  }
+}

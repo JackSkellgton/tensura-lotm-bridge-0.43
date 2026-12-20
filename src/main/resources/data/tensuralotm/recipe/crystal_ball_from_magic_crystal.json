@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [ " G ", "GCG", " S " ],
+  "key": {
+    "G": { "item": "minecraft:glass" },
+    "C": { "item": "tensura:high_quality_magic_crystal" },
+    "S": { "item": "tensura:silver_ingot" }
+  },
+  "result": { "id": "lotmcraft:crystal_ball", "count": 1 }
+}

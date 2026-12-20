@@ -1,0 +1,10 @@
+{
+  "title": "task.tensuralotm.alchemists_blackfish_blood.title",
+  "description": "task.tensuralotm.alchemists_blackfish_blood.description",
+  "rank": "F",
+  "required_item": "lotmcraft:goat_horned_blackfish_blood",
+  "amount": 2,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 2,
+  "experience": 30
+}

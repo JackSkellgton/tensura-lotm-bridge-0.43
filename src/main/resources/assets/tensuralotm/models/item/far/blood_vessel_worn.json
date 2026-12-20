@@ -1,0 +1,9 @@
+{
+  "parent": "tensuralotm:item/blood_vessel_worn",
+  "loader": "neoforge:obj",
+  "model": "tensuralotm:models/artifact/blood_vessel_worn_far.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "render_type": "minecraft:cutout"
+}

@@ -1,0 +1,30 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "tensuralotm:item/selena_ashes_heart"
+  },
+  "base": {
+    "parent": "tensuralotm:item/near/selena_ashes_heart"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "tensuralotm:item/icon/selena_ashes_heart"
+    },
+    "thirdperson_righthand": {
+      "parent": "tensuralotm:item/far/selena_ashes_heart"
+    },
+    "thirdperson_lefthand": {
+      "parent": "tensuralotm:item/far/selena_ashes_heart"
+    },
+    "ground": {
+      "parent": "tensuralotm:item/far/selena_ashes_heart"
+    },
+    "fixed": {
+      "parent": "tensuralotm:item/far/selena_ashes_heart"
+    },
+    "head": {
+      "parent": "tensuralotm:item/far/selena_ashes_heart"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "tensuralotm:item/near/sun_emblem",
+  "loader": "neoforge:obj",
+  "model": "tensuralotm:models/artifact/sun_emblem_far.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "render_type": "minecraft:cutout"
+}

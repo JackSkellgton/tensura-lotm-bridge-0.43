@@ -1,0 +1,30 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "tensuralotm:item/antigonus_puppet"
+  },
+  "base": {
+    "parent": "tensuralotm:item/near/antigonus_puppet"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "tensuralotm:item/icon/antigonus_puppet"
+    },
+    "thirdperson_righthand": {
+      "parent": "tensuralotm:item/far/antigonus_puppet"
+    },
+    "thirdperson_lefthand": {
+      "parent": "tensuralotm:item/far/antigonus_puppet"
+    },
+    "ground": {
+      "parent": "tensuralotm:item/far/antigonus_puppet"
+    },
+    "fixed": {
+      "parent": "tensuralotm:item/far/antigonus_puppet"
+    },
+    "head": {
+      "parent": "tensuralotm:item/far/antigonus_puppet"
+    }
+  }
+}

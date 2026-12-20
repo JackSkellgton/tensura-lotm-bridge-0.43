@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [ { "item": "lotmcraft:ancient_wraith_dust" },{ "item": "minecraft:stone" } ],
+  "result": { "id": "tensura:magic_stone", "count": 1 }
+}

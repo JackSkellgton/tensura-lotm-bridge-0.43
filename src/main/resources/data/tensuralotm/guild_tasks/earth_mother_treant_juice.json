@@ -1,0 +1,10 @@
+{
+  "title": "task.tensuralotm.earth_mother_treant_juice.title",
+  "description": "task.tensuralotm.earth_mother_treant_juice.description",
+  "rank": "E",
+  "required_item": "lotmcraft:mist_treant_juice",
+  "amount": 3,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 4,
+  "experience": 60
+}

@@ -1,0 +1,6 @@
+{
+  "order": 210,
+  "size": 1,
+  "icon": "tensuralotm:slot/empty_sealed_mirror_slot",
+  "validators": ["curios:tag"]
+}

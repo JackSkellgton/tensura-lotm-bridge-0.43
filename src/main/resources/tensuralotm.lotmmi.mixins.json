@@ -1,0 +1,19 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.mcslop.tensuralotm.mixin.lotmmi",
+  "plugin": "com.mcslop.tensuralotm.mixin.lotmmi.LotmmiMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CreepingHungerSoulMixin",
+    "CycleSoulPacketMixin",
+    "ArrodesTensuraMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "client": [
+    "CycleSoulKeyMixin",
+    "IntrospectReserveMixin"
+  ]
+}

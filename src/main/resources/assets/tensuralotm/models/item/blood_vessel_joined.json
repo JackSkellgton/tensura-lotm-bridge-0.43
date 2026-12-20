@@ -1,0 +1,30 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "tensuralotm:item/blood_vessel"
+  },
+  "base": {
+    "parent": "tensuralotm:item/near/blood_vessel_joined"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "tensuralotm:item/icon/blood_vessel_joined"
+    },
+    "thirdperson_righthand": {
+      "parent": "tensuralotm:item/far/blood_vessel_joined"
+    },
+    "thirdperson_lefthand": {
+      "parent": "tensuralotm:item/far/blood_vessel_joined"
+    },
+    "ground": {
+      "parent": "tensuralotm:item/far/blood_vessel_joined"
+    },
+    "fixed": {
+      "parent": "tensuralotm:item/far/blood_vessel_joined"
+    },
+    "head": {
+      "parent": "tensuralotm:item/far/blood_vessel_joined"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "task.tensuralotm.sun_rooster_comb.title",
+  "description": "task.tensuralotm.sun_rooster_comb.description",
+  "rank": "E",
+  "required_item": "lotmcraft:dawn_rooster_red_comb",
+  "amount": 2,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 4,
+  "experience": 60
+}

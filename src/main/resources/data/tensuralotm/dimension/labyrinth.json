@@ -1,0 +1,13 @@
+{
+  "type": "tensuralotm:labyrinth",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "tensuralotm:labyrinth",
+      "lakes": false,
+      "features": false,
+      "layers": [],
+      "structure_overrides": []
+    }
+  }
+}
