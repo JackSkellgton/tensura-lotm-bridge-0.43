@@ -1,25 +1,33 @@
+# Tensura x LOTM Bridge
 
-Installation information
-=======
+A NeoForge addon for Minecraft 1.21.1 that makes two big mods play as one game:
+**Tensura** (That Time I Got Reincarnated as a Slime) and **LOTMCraft** (Lord of the Mysteries).
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+Both mods bring a full power system of their own: skills and magicules in Tensura,
+Beyonder pathways and Sequences in LOTMCraft. In one modpack they ignore each other.
+This bridge makes them react to each other: LOTM powers get Tensura counterparts,
+barriers, cages and time stops of both mods interact, and artifacts, bosses and
+Uniquenesses carry across.
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+This repository holds **version 0.43.0**.
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+## Requirements
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+- Minecraft 1.21.1, NeoForge 21.1.268 or newer
+- LOTMCraft and Tensura (with their own requirements)
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+## Building
+
+The jars of LOTMCraft, Tensura and the other mods it compiles against are not
+included (they belong to their authors). Put them in `libs/`, then run
+`./gradlew build`. The jar lands in `build/libs/`.
+
+## Credits and license
+
+The code, Blender scripts and models in this repository are original work, released
+under the MIT License (see `LICENSE`). Sounds are either made for this mod or come
+from the SFXMint library (CC0, AI-generated); see `SOUNDS.md`.
+
+Tensura, LOTMCraft and every other mod named here belong to their own authors and
+are not part of this repository. Lord of the Mysteries is by Cuttlefish That Loves
+Diving; That Time I Got Reincarnated as a Slime is by Fuse. This is a fan-made addon.
